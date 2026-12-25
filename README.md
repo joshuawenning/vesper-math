@@ -1,6 +1,6 @@
 # Vesper Math
 
-> An illustrated adventure in mathematics
+> Illustrated adventure game in mathematics
 
 ## Development
 
